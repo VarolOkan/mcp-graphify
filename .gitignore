@@ -1,0 +1,5 @@
+node_modules/
+graphify-out/graph.json
+graphify-out/.graphify_labels.json
+*.log
+.env
