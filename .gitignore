@@ -1,5 +1,12 @@
 node_modules/
-graphify-out/graph.json
-graphify-out/.graphify_labels.json
 *.log
 .env
+
+# graphify - regeneratable artifacts
+.graphify/graph.html
+.graphify/GRAPH_REPORT.md
+.graphify/cost.json
+.graphify/.rebuild.lock
+.graphify/converted/
+.graphify/memory/
+

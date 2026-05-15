@@ -1,0 +1,3597 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "mcp_tool_set",
+        "label": "MCP Tool Set",
+        "nodes": [
+          "query_graph_tool",
+          "get_node_tool",
+          "get_neighbors_tool",
+          "get_community_tool",
+          "god_nodes_tool",
+          "graph_stats_tool",
+          "shortest_path_tool"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0
+      },
+      {
+        "id": "server_startup_pipeline",
+        "label": "Server Startup Pipeline",
+        "nodes": [
+          "index_main",
+          "graph_loader_loadgraph",
+          "graph_store_graphstore",
+          "server_createserver"
+        ],
+        "relation": "sequenced",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0
+      },
+      {
+        "id": "mcp_installer_suite",
+        "label": "MCP Installer Suite",
+        "nodes": [
+          "install_install",
+          "install_uninstall",
+          "install_installskill",
+          "install_getconfigpath",
+          "install_getmcpkey"
+        ],
+        "relation": "cooperate",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "graph-store.js",
+      "file_type": "code",
+      "source_file": "src/graph-store.js",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "graph-store.js",
+      "id": "src_graph_store_js"
+    },
+    {
+      "label": "GraphStore",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "graphstore",
+      "id": "src_graph_store_graphstore"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L2",
+      "community": 2,
+      "norm_label": ".constructor()",
+      "id": "src_graph_store_graphstore_constructor"
+    },
+    {
+      "label": ".applyCommunityLabels()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L21",
+      "community": 2,
+      "norm_label": ".applycommunitylabels()",
+      "id": "src_graph_store_graphstore_applycommunitylabels"
+    },
+    {
+      "label": ".getNode()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L25",
+      "community": 2,
+      "norm_label": ".getnode()",
+      "id": "src_graph_store_graphstore_getnode"
+    },
+    {
+      "label": ".findNodeByLabel()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L29",
+      "community": 2,
+      "norm_label": ".findnodebylabel()",
+      "id": "src_graph_store_graphstore_findnodebylabel"
+    },
+    {
+      "label": ".getNeighbors()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L44",
+      "community": 2,
+      "norm_label": ".getneighbors()",
+      "id": "src_graph_store_graphstore_getneighbors"
+    },
+    {
+      "label": "._nodeCommunity()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L69",
+      "community": 2,
+      "norm_label": "._nodecommunity()",
+      "id": "src_graph_store_graphstore_nodecommunity"
+    },
+    {
+      "label": ".getCommunity()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L74",
+      "community": 2,
+      "norm_label": ".getcommunity()",
+      "id": "src_graph_store_graphstore_getcommunity"
+    },
+    {
+      "label": ".godNodes()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L86",
+      "community": 2,
+      "norm_label": ".godnodes()",
+      "id": "src_graph_store_graphstore_godnodes"
+    },
+    {
+      "label": ".stats()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L97",
+      "community": 2,
+      "norm_label": ".stats()",
+      "id": "src_graph_store_graphstore_stats"
+    },
+    {
+      "label": ".shortestPath()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L125",
+      "community": 2,
+      "norm_label": ".shortestpath()",
+      "id": "src_graph_store_graphstore_shortestpath"
+    },
+    {
+      "label": ".allNodeLabels()",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L171",
+      "community": 2,
+      "norm_label": ".allnodelabels()",
+      "id": "src_graph_store_graphstore_allnodelabels"
+    },
+    {
+      "label": "graph-loader.js",
+      "file_type": "code",
+      "source_file": "src/graph-loader.js",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "graph-loader.js",
+      "id": "src_graph_loader_js"
+    },
+    {
+      "label": "loadGraph()",
+      "file_type": "code",
+      "source_file": "graph-loader.js",
+      "source_location": "L5",
+      "community": 3,
+      "norm_label": "loadgraph()",
+      "id": "src_graph_loader_loadgraph"
+    },
+    {
+      "label": "server.js",
+      "file_type": "code",
+      "source_file": "src/server.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "server.js",
+      "id": "src_server_js"
+    },
+    {
+      "label": "wrap()",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L10",
+      "community": 0,
+      "norm_label": "wrap()",
+      "id": "src_server_wrap"
+    },
+    {
+      "label": "createServer()",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L17",
+      "community": 0,
+      "norm_label": "createserver()",
+      "id": "src_server_createserver"
+    },
+    {
+      "label": "install.js",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": "L1",
+      "community": 3,
+      "norm_label": "install.js",
+      "id": "src_install_js"
+    },
+    {
+      "label": "CONFIG_PATHS",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L5",
+      "community": 3,
+      "norm_label": "config_paths",
+      "id": "src_install_config_paths"
+    },
+    {
+      "label": "findVSCodeConfig()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L12",
+      "community": 3,
+      "norm_label": "findvscodeconfig()",
+      "id": "src_install_findvscodeconfig"
+    },
+    {
+      "label": "findOpencodeConfig()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L23",
+      "community": 3,
+      "norm_label": "findopencodeconfig()",
+      "id": "src_install_findopencodeconfig"
+    },
+    {
+      "label": "getConfigPath()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L34",
+      "community": 3,
+      "norm_label": "getconfigpath()",
+      "id": "src_install_getconfigpath"
+    },
+    {
+      "label": "getMcpKey()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L45",
+      "community": 3,
+      "norm_label": "getmcpkey()",
+      "id": "src_install_getmcpkey"
+    },
+    {
+      "label": "install()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L51",
+      "community": 3,
+      "norm_label": "install()",
+      "id": "src_install_install"
+    },
+    {
+      "label": "uninstall()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L97",
+      "community": 3,
+      "norm_label": "uninstall()",
+      "id": "src_install_uninstall"
+    },
+    {
+      "label": "installSkill()",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L126",
+      "community": 3,
+      "norm_label": "installskill()",
+      "id": "src_install_installskill"
+    },
+    {
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L1",
+      "community": 3,
+      "norm_label": "index.js",
+      "id": "src_index_js"
+    },
+    {
+      "label": "printHelp()",
+      "file_type": "code",
+      "source_file": "index.js",
+      "source_location": "L13",
+      "community": 3,
+      "norm_label": "printhelp()",
+      "id": "src_index_printhelp"
+    },
+    {
+      "label": "parseArgs()",
+      "file_type": "code",
+      "source_file": "index.js",
+      "source_location": "L40",
+      "community": 3,
+      "norm_label": "parseargs()",
+      "id": "src_index_parseargs"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "index.js",
+      "source_location": "L60",
+      "community": 3,
+      "norm_label": "main()",
+      "id": "src_index_main"
+    },
+    {
+      "label": "query-graph.js",
+      "file_type": "code",
+      "source_file": "src/tools/query-graph.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "query-graph.js",
+      "id": "src_tools_query_graph_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/query-graph.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_query_graph_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/query-graph.js",
+      "source_location": "L20",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_query_graph_handler"
+    },
+    {
+      "label": "get-node.js",
+      "file_type": "code",
+      "source_file": "src/tools/get-node.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "get-node.js",
+      "id": "src_tools_get_node_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/get-node.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_get_node_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/get-node.js",
+      "source_location": "L9",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_get_node_handler"
+    },
+    {
+      "label": "get-neighbors.js",
+      "file_type": "code",
+      "source_file": "src/tools/get-neighbors.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "get-neighbors.js",
+      "id": "src_tools_get_neighbors_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/get-neighbors.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_get_neighbors_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/get-neighbors.js",
+      "source_location": "L10",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_get_neighbors_handler"
+    },
+    {
+      "label": "get-community.js",
+      "file_type": "code",
+      "source_file": "src/tools/get-community.js",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "get-community.js",
+      "id": "src_tools_get_community_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/get-community.js",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "schema",
+      "id": "tools_get_community_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/get-community.js",
+      "source_location": "L12",
+      "community": 9,
+      "norm_label": "handler()",
+      "id": "tools_get_community_handler"
+    },
+    {
+      "label": "god-nodes.js",
+      "file_type": "code",
+      "source_file": "src/tools/god-nodes.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "god-nodes.js",
+      "id": "src_tools_god_nodes_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/god-nodes.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_god_nodes_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/god-nodes.js",
+      "source_location": "L8",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_god_nodes_handler"
+    },
+    {
+      "label": "graph-stats.js",
+      "file_type": "code",
+      "source_file": "src/tools/graph-stats.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "graph-stats.js",
+      "id": "src_tools_graph_stats_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/graph-stats.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_graph_stats_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/graph-stats.js",
+      "source_location": "L6",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_graph_stats_handler"
+    },
+    {
+      "label": "shortest-path.js",
+      "file_type": "code",
+      "source_file": "src/tools/shortest-path.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "shortest-path.js",
+      "id": "src_tools_shortest_path_js"
+    },
+    {
+      "label": "schema",
+      "file_type": "code",
+      "source_file": "tools/shortest-path.js",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "schema",
+      "id": "tools_shortest_path_schema"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "tools/shortest-path.js",
+      "source_location": "L10",
+      "community": 0,
+      "norm_label": "handler()",
+      "id": "tools_shortest_path_handler"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "readme.md",
+      "id": "readme_md"
+    },
+    {
+      "label": "mcp-graphify",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "mcp-graphify",
+      "id": "mcp_graphify_readme_mcp_graphify"
+    },
+    {
+      "label": "Quick Start",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "community": 1,
+      "norm_label": "quick start",
+      "id": "mcp_graphify_readme_quick_start"
+    },
+    {
+      "label": "code:bash (# Install globally)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "community": 1,
+      "norm_label": "code:bash (# install globally)",
+      "id": "mcp_graphify_readme_codeblock_1"
+    },
+    {
+      "label": "code:bash (npx mcp-graphify --graph-dir .graphify)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "community": 1,
+      "norm_label": "code:bash (npx mcp-graphify --graph-dir .graphify)",
+      "id": "mcp_graphify_readme_codeblock_2"
+    },
+    {
+      "label": "MCP Host Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "community": 7,
+      "norm_label": "mcp host setup",
+      "id": "mcp_graphify_readme_mcp_host_setup"
+    },
+    {
+      "label": "Claude Desktop",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "community": 7,
+      "norm_label": "claude desktop",
+      "id": "mcp_graphify_readme_claude_desktop"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L34",
+      "community": 7,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_3"
+    },
+    {
+      "label": "opencode",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "community": 7,
+      "norm_label": "opencode",
+      "id": "mcp_graphify_readme_opencode"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "community": 7,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_4"
+    },
+    {
+      "label": "VS Code (GitHub Copilot)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "community": 7,
+      "norm_label": "vs code (github copilot)",
+      "id": "mcp_graphify_readme_vs_code_github_copilot"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "community": 7,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_5"
+    },
+    {
+      "label": "Auto-install",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L87",
+      "community": 7,
+      "norm_label": "auto-install",
+      "id": "mcp_graphify_readme_auto_install"
+    },
+    {
+      "label": "code:bash (# Detect and install for all supported MCP hosts)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "community": 7,
+      "norm_label": "code:bash (# detect and install for all supported mcp hosts)",
+      "id": "mcp_graphify_readme_codeblock_6"
+    },
+    {
+      "label": "code:bash (mcp-graphify uninstall --host claude)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L104",
+      "community": 7,
+      "norm_label": "code:bash (mcp-graphify uninstall --host claude)",
+      "id": "mcp_graphify_readme_codeblock_7"
+    },
+    {
+      "label": "Agent Definition (opencode SKILL.md)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L111",
+      "community": 1,
+      "norm_label": "agent definition (opencode skill.md)",
+      "id": "mcp_graphify_readme_agent_definition_opencode_skill_md"
+    },
+    {
+      "label": "code:bash (mcp-graphify install --skill)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L115",
+      "community": 1,
+      "norm_label": "code:bash (mcp-graphify install --skill)",
+      "id": "mcp_graphify_readme_codeblock_8"
+    },
+    {
+      "label": "CLI Reference",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L132",
+      "community": 1,
+      "norm_label": "cli reference",
+      "id": "mcp_graphify_readme_cli_reference"
+    },
+    {
+      "label": "code:block9 (mcp-graphify <command> [options])",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L134",
+      "community": 1,
+      "norm_label": "code:block9 (mcp-graphify <command> [options])",
+      "id": "mcp_graphify_readme_codeblock_9"
+    },
+    {
+      "label": "Tool Reference",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L163",
+      "community": 4,
+      "norm_label": "tool reference",
+      "id": "mcp_graphify_readme_tool_reference"
+    },
+    {
+      "label": "`query_graph`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L167",
+      "community": 4,
+      "norm_label": "`query_graph`",
+      "id": "mcp_graphify_readme_query_graph"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L181",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_10"
+    },
+    {
+      "label": "`get_node`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L194",
+      "community": 4,
+      "norm_label": "`get_node`",
+      "id": "mcp_graphify_readme_get_node"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L209",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_11"
+    },
+    {
+      "label": "`get_neighbors`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L222",
+      "community": 4,
+      "norm_label": "`get_neighbors`",
+      "id": "mcp_graphify_readme_get_neighbors"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L235",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_12"
+    },
+    {
+      "label": "`get_community`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L248",
+      "community": 4,
+      "norm_label": "`get_community`",
+      "id": "mcp_graphify_readme_get_community"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L260",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_13"
+    },
+    {
+      "label": "`god_nodes`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L273",
+      "community": 4,
+      "norm_label": "`god_nodes`",
+      "id": "mcp_graphify_readme_god_nodes"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L285",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_14"
+    },
+    {
+      "label": "`graph_stats`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L298",
+      "community": 4,
+      "norm_label": "`graph_stats`",
+      "id": "mcp_graphify_readme_graph_stats"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L306",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_15"
+    },
+    {
+      "label": "`shortest_path`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L319",
+      "community": 4,
+      "norm_label": "`shortest_path`",
+      "id": "mcp_graphify_readme_shortest_path"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L332",
+      "community": 4,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_16"
+    },
+    {
+      "label": "Data Format",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L345",
+      "community": 1,
+      "norm_label": "data format",
+      "id": "mcp_graphify_readme_data_format"
+    },
+    {
+      "label": "graph.json",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L349",
+      "community": 1,
+      "norm_label": "graph.json",
+      "id": "mcp_graphify_readme_graph_json"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L351",
+      "community": 1,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_17"
+    },
+    {
+      "label": "Community labels (optional)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L385",
+      "community": 1,
+      "norm_label": "community labels (optional)",
+      "id": "mcp_graphify_readme_community_labels_optional"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L389",
+      "community": 1,
+      "norm_label": "code:json ({)",
+      "id": "mcp_graphify_readme_codeblock_18"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L399",
+      "community": 1,
+      "norm_label": "architecture",
+      "id": "mcp_graphify_readme_architecture"
+    },
+    {
+      "label": "code:block19 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L401",
+      "community": 1,
+      "norm_label": "code:block19 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "id": "mcp_graphify_readme_codeblock_19"
+    },
+    {
+      "label": "Project Structure",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L440",
+      "community": 1,
+      "norm_label": "project structure",
+      "id": "mcp_graphify_readme_project_structure"
+    },
+    {
+      "label": "code:block20 (mcp-graphify/)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L442",
+      "community": 1,
+      "norm_label": "code:block20 (mcp-graphify/)",
+      "id": "mcp_graphify_readme_codeblock_20"
+    },
+    {
+      "label": "Development",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L466",
+      "community": 1,
+      "norm_label": "development",
+      "id": "mcp_graphify_readme_development"
+    },
+    {
+      "label": "code:bash (# Clone and install)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L468",
+      "community": 1,
+      "norm_label": "code:bash (# clone and install)",
+      "id": "mcp_graphify_readme_codeblock_21"
+    },
+    {
+      "label": "Test with MCP Inspector",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L484",
+      "community": 1,
+      "norm_label": "test with mcp inspector",
+      "id": "mcp_graphify_readme_test_with_mcp_inspector"
+    },
+    {
+      "label": "code:bash (npx @modelcontextprotocol/inspector node src/index.js --grap)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L486",
+      "community": 1,
+      "norm_label": "code:bash (npx @modelcontextprotocol/inspector node src/index.js --grap)",
+      "id": "mcp_graphify_readme_codeblock_22"
+    },
+    {
+      "label": "License",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L492",
+      "community": 1,
+      "norm_label": "license",
+      "id": "mcp_graphify_readme_license"
+    },
+    {
+      "label": "Login",
+      "file_type": "code",
+      "source_file": "src/auth/login.ts",
+      "community": 8,
+      "norm_label": "login",
+      "id": "auth_login"
+    },
+    {
+      "label": "SessionManager",
+      "file_type": "code",
+      "source_file": "src/auth/session.ts",
+      "community": 8,
+      "norm_label": "sessionmanager",
+      "id": "auth_session"
+    },
+    {
+      "label": "Logout",
+      "file_type": "code",
+      "source_file": "src/auth/logout.ts",
+      "community": 8,
+      "norm_label": "logout",
+      "id": "auth_logout"
+    },
+    {
+      "label": "QueryBuilder",
+      "file_type": "code",
+      "source_file": "src/db/query.ts",
+      "community": 8,
+      "norm_label": "querybuilder",
+      "id": "db_query"
+    },
+    {
+      "label": "MigrationRunner",
+      "file_type": "code",
+      "source_file": "src/db/migrate.ts",
+      "community": 8,
+      "norm_label": "migrationrunner",
+      "id": "db_migrate"
+    },
+    {
+      "label": "AuthMiddleware",
+      "file_type": "code",
+      "source_file": "src/api/middleware.ts",
+      "community": 8,
+      "norm_label": "authmiddleware",
+      "id": "api_middleware"
+    },
+    {
+      "label": "RouteHandler",
+      "file_type": "code",
+      "source_file": "src/api/routes.ts",
+      "community": 8,
+      "norm_label": "routehandler",
+      "id": "api_routes"
+    },
+    {
+      "label": "Architecture Overview",
+      "file_type": "document",
+      "source_file": "docs/architecture.md",
+      "community": 10,
+      "norm_label": "architecture overview",
+      "id": "arch_overview"
+    },
+    {
+      "label": "Auth Design",
+      "file_type": "document",
+      "source_file": "docs/auth-design.md",
+      "community": 10,
+      "norm_label": "auth design",
+      "id": "auth_design"
+    },
+    {
+      "label": "graph-store.js",
+      "file_type": "code",
+      "source_file": "graph-store.js",
+      "source_location": "L1",
+      "id": "graph_store_js",
+      "community": 2,
+      "norm_label": "graph-store.js"
+    },
+    {
+      "label": "graph-loader.js",
+      "file_type": "code",
+      "source_file": "graph-loader.js",
+      "source_location": "L1",
+      "id": "graph_loader_js",
+      "community": 2,
+      "norm_label": "graph-loader.js"
+    },
+    {
+      "label": "server.js",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L1",
+      "id": "server_js",
+      "community": 0,
+      "norm_label": "server.js"
+    },
+    {
+      "label": "install.js",
+      "file_type": "code",
+      "source_file": "install.js",
+      "source_location": "L1",
+      "id": "install_js",
+      "community": 3,
+      "norm_label": "install.js"
+    },
+    {
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "index.js",
+      "source_location": "L1",
+      "id": "index_js",
+      "community": 3,
+      "norm_label": "index.js"
+    },
+    {
+      "label": "query-graph.js",
+      "file_type": "code",
+      "source_file": "tools/query-graph.js",
+      "source_location": "L1",
+      "id": "tools_query_graph_js",
+      "community": 0,
+      "norm_label": "query-graph.js"
+    },
+    {
+      "label": "get-node.js",
+      "file_type": "code",
+      "source_file": "tools/get-node.js",
+      "source_location": "L1",
+      "id": "tools_get_node_js",
+      "community": 0,
+      "norm_label": "get-node.js"
+    },
+    {
+      "label": "get-neighbors.js",
+      "file_type": "code",
+      "source_file": "tools/get-neighbors.js",
+      "source_location": "L1",
+      "id": "tools_get_neighbors_js",
+      "community": 0,
+      "norm_label": "get-neighbors.js"
+    },
+    {
+      "label": "get-community.js",
+      "file_type": "code",
+      "source_file": "tools/get-community.js",
+      "source_location": "L1",
+      "id": "tools_get_community_js",
+      "community": 9,
+      "norm_label": "get-community.js"
+    },
+    {
+      "label": "god-nodes.js",
+      "file_type": "code",
+      "source_file": "tools/god-nodes.js",
+      "source_location": "L1",
+      "id": "tools_god_nodes_js",
+      "community": 0,
+      "norm_label": "god-nodes.js"
+    },
+    {
+      "label": "graph-stats.js",
+      "file_type": "code",
+      "source_file": "tools/graph-stats.js",
+      "source_location": "L1",
+      "id": "tools_graph_stats_js",
+      "community": 0,
+      "norm_label": "graph-stats.js"
+    },
+    {
+      "label": "shortest-path.js",
+      "file_type": "code",
+      "source_file": "tools/shortest-path.js",
+      "source_location": "L1",
+      "id": "tools_shortest_path_js",
+      "community": 0,
+      "norm_label": "shortest-path.js"
+    },
+    {
+      "label": "GraphStore",
+      "file_type": "code",
+      "source_file": "src/graph-store.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "graph_store_graphstore",
+      "community": 6,
+      "norm_label": "graphstore"
+    },
+    {
+      "label": "loadGraph",
+      "file_type": "code",
+      "source_file": "src/graph-loader.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "graph_loader_loadgraph",
+      "community": 5,
+      "norm_label": "loadgraph"
+    },
+    {
+      "label": "createServer",
+      "file_type": "code",
+      "source_file": "src/server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_createserver",
+      "community": 6,
+      "norm_label": "createserver"
+    },
+    {
+      "label": "wrap",
+      "file_type": "code",
+      "source_file": "src/server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_wrap",
+      "community": 6,
+      "norm_label": "wrap"
+    },
+    {
+      "label": "install",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_install",
+      "community": 5,
+      "norm_label": "install"
+    },
+    {
+      "label": "uninstall",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_uninstall",
+      "community": 5,
+      "norm_label": "uninstall"
+    },
+    {
+      "label": "installSkill",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_installskill",
+      "community": 5,
+      "norm_label": "installskill"
+    },
+    {
+      "label": "findVSCodeConfig",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_findvscodeconfig",
+      "community": 5,
+      "norm_label": "findvscodeconfig"
+    },
+    {
+      "label": "findOpencodeConfig",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_findopencodeconfig",
+      "community": 5,
+      "norm_label": "findopencodeconfig"
+    },
+    {
+      "label": "getConfigPath",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_getconfigpath",
+      "community": 5,
+      "norm_label": "getconfigpath"
+    },
+    {
+      "label": "getMcpKey",
+      "file_type": "code",
+      "source_file": "src/install.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "install_getmcpkey",
+      "community": 5,
+      "norm_label": "getmcpkey"
+    },
+    {
+      "label": "main",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_main",
+      "community": 5,
+      "norm_label": "main"
+    },
+    {
+      "label": "parseArgs",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_parseargs",
+      "community": 5,
+      "norm_label": "parseargs"
+    },
+    {
+      "label": "printHelp",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_printhelp",
+      "community": 5,
+      "norm_label": "printhelp"
+    },
+    {
+      "label": "query-graph tool",
+      "file_type": "code",
+      "source_file": "src/tools/query-graph.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "query_graph_tool",
+      "community": 6,
+      "norm_label": "query-graph tool"
+    },
+    {
+      "label": "get-node tool",
+      "file_type": "code",
+      "source_file": "src/tools/get-node.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "get_node_tool",
+      "community": 6,
+      "norm_label": "get-node tool"
+    },
+    {
+      "label": "get-neighbors tool",
+      "file_type": "code",
+      "source_file": "src/tools/get-neighbors.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "get_neighbors_tool",
+      "community": 6,
+      "norm_label": "get-neighbors tool"
+    },
+    {
+      "label": "get-community tool",
+      "file_type": "code",
+      "source_file": "src/tools/get-community.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "get_community_tool",
+      "community": 6,
+      "norm_label": "get-community tool"
+    },
+    {
+      "label": "god-nodes tool",
+      "file_type": "code",
+      "source_file": "src/tools/god-nodes.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "god_nodes_tool",
+      "community": 6,
+      "norm_label": "god-nodes tool"
+    },
+    {
+      "label": "graph-stats tool",
+      "file_type": "code",
+      "source_file": "src/tools/graph-stats.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "graph_stats_tool",
+      "community": 6,
+      "norm_label": "graph-stats tool"
+    },
+    {
+      "label": "shortest-path tool",
+      "file_type": "code",
+      "source_file": "src/tools/shortest-path.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "shortest_path_tool",
+      "community": 6,
+      "norm_label": "shortest-path tool"
+    },
+    {
+      "label": "mcp-graphify",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_mcp_graphify",
+      "community": 5,
+      "norm_label": "mcp-graphify"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_graphify",
+      "community": 5,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "MCP Protocol",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_mcp_protocol",
+      "community": 6,
+      "norm_label": "mcp protocol"
+    },
+    {
+      "label": "ESM no-build design",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_design_esm",
+      "community": 5,
+      "norm_label": "esm no-build design"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/graph-store.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_js",
+      "target": "src_graph_store_graphstore"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/graph-loader.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_js",
+      "target": "src_graph_loader_js"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_applycommunitylabels"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_getnode"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_findnodebylabel"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_getneighbors"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L69",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_nodecommunity"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L74",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_getcommunity"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_godnodes"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_stats"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_shortestpath"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L171",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_store_graphstore_allnodelabels"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/graph-loader.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "src_graph_loader_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "graph_store_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-loader.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_graph_store_graphstore",
+      "target": "graph_loader_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-store.js",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_store_graphstore_nodecommunity",
+      "target": "src_graph_store_graphstore_getcommunity"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/graph-loader.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_loader_js",
+      "target": "src_graph_loader_loadgraph"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_loader_js",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_graph_loader_loadgraph",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "src_graph_loader_loadgraph",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-loader.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_graph_loader_loadgraph",
+      "target": "graph_loader_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_graph_loader_loadgraph",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_query_graph_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_get_node_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_get_neighbors_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_get_community_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_god_nodes_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_graph_stats_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_tools_shortest_path_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_server_wrap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_server_createserver"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_js",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_wrap",
+      "target": "src_server_createserver"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_server_wrap",
+      "target": "server_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_server_createserver",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.js",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "src_server_createserver",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "src_server_createserver",
+      "target": "server_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_server_createserver",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_config_paths"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_findvscodeconfig"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_findopencodeconfig"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_getconfigpath"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_getmcpkey"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_install"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L95",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_uninstall"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/install.js",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_install_installskill"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_js",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_install_config_paths",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_findvscodeconfig",
+      "target": "src_install_getconfigpath"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_install_findvscodeconfig",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_findopencodeconfig",
+      "target": "src_install_getconfigpath"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "src_install_findopencodeconfig",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_getconfigpath",
+      "target": "src_install_install"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_getconfigpath",
+      "target": "src_install_uninstall"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "src_install_getconfigpath",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_getmcpkey",
+      "target": "src_install_install"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_getmcpkey",
+      "target": "src_install_uninstall"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "src_install_getmcpkey",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L93",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_install",
+      "target": "src_install_installskill"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_install",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.js",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "src_install_install",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "src_install_install",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_install_install",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_install_uninstall",
+      "target": "src_index_js"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.js",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "src_install_uninstall",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "src_install_uninstall",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_install_uninstall",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "install.js",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "src_install_installskill",
+      "target": "install_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_js",
+      "target": "src_index_printhelp"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_js",
+      "target": "src_index_parseargs"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_js",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_printhelp",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_index_printhelp",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_parseargs",
+      "target": "src_index_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "src_index_parseargs",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "src_index_main",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/query-graph.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_query_graph_js",
+      "target": "tools_query_graph_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/query-graph.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_query_graph_js",
+      "target": "tools_query_graph_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/query-graph.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_query_graph_schema",
+      "target": "tools_query_graph_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/query-graph.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tools_query_graph_handler",
+      "target": "tools_query_graph_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-node.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_node_js",
+      "target": "tools_get_node_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-node.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_node_js",
+      "target": "tools_get_node_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-node.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_get_node_schema",
+      "target": "tools_get_node_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-node.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_get_node_handler",
+      "target": "tools_get_node_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-neighbors.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_neighbors_js",
+      "target": "tools_get_neighbors_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-neighbors.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_neighbors_js",
+      "target": "tools_get_neighbors_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-neighbors.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_get_neighbors_schema",
+      "target": "tools_get_neighbors_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-neighbors.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tools_get_neighbors_handler",
+      "target": "tools_get_neighbors_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-community.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_community_js",
+      "target": "tools_get_community_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/get-community.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_get_community_js",
+      "target": "tools_get_community_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-community.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_get_community_schema",
+      "target": "tools_get_community_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/get-community.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tools_get_community_handler",
+      "target": "tools_get_community_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/god-nodes.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_god_nodes_js",
+      "target": "tools_god_nodes_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/god-nodes.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_god_nodes_js",
+      "target": "tools_god_nodes_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/god-nodes.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_god_nodes_schema",
+      "target": "tools_god_nodes_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/god-nodes.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tools_god_nodes_handler",
+      "target": "tools_god_nodes_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/graph-stats.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_graph_stats_js",
+      "target": "tools_graph_stats_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/graph-stats.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_graph_stats_js",
+      "target": "tools_graph_stats_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/graph-stats.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_graph_stats_schema",
+      "target": "tools_graph_stats_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/graph-stats.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tools_graph_stats_handler",
+      "target": "tools_graph_stats_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/shortest-path.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_shortest_path_js",
+      "target": "tools_shortest_path_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/tools/shortest-path.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_tools_shortest_path_js",
+      "target": "tools_shortest_path_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/shortest-path.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tools_shortest_path_schema",
+      "target": "tools_shortest_path_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/shortest-path.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tools_shortest_path_handler",
+      "target": "tools_shortest_path_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_md",
+      "target": "mcp_graphify_readme_mcp_graphify"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_quick_start"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_mcp_host_setup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_agent_definition_opencode_skill_md"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L132",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_cli_reference"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_tool_reference"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L345",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_data_format"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L399",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_architecture"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L440",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_project_structure"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L466",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_development"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L492",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_graphify",
+      "target": "mcp_graphify_readme_license"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_quick_start",
+      "target": "mcp_graphify_readme_codeblock_1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_quick_start",
+      "target": "mcp_graphify_readme_codeblock_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_host_setup",
+      "target": "mcp_graphify_readme_claude_desktop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_host_setup",
+      "target": "mcp_graphify_readme_opencode"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_host_setup",
+      "target": "mcp_graphify_readme_vs_code_github_copilot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_mcp_host_setup",
+      "target": "mcp_graphify_readme_auto_install"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_claude_desktop",
+      "target": "mcp_graphify_readme_codeblock_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_opencode",
+      "target": "mcp_graphify_readme_codeblock_4"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_vs_code_github_copilot",
+      "target": "mcp_graphify_readme_codeblock_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_auto_install",
+      "target": "mcp_graphify_readme_codeblock_6"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_auto_install",
+      "target": "mcp_graphify_readme_codeblock_7"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L115",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_agent_definition_opencode_skill_md",
+      "target": "mcp_graphify_readme_codeblock_8"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_cli_reference",
+      "target": "mcp_graphify_readme_codeblock_9"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L167",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_query_graph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L194",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_get_node"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L222",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_get_neighbors"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L248",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_get_community"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L273",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_god_nodes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L298",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_graph_stats"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L319",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_tool_reference",
+      "target": "mcp_graphify_readme_shortest_path"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_query_graph",
+      "target": "mcp_graphify_readme_codeblock_10"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_get_node",
+      "target": "mcp_graphify_readme_codeblock_11"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L235",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_get_neighbors",
+      "target": "mcp_graphify_readme_codeblock_12"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L260",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_get_community",
+      "target": "mcp_graphify_readme_codeblock_13"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_god_nodes",
+      "target": "mcp_graphify_readme_codeblock_14"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L306",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_graph_stats",
+      "target": "mcp_graphify_readme_codeblock_15"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L332",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_shortest_path",
+      "target": "mcp_graphify_readme_codeblock_16"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L349",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_data_format",
+      "target": "mcp_graphify_readme_graph_json"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L385",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_data_format",
+      "target": "mcp_graphify_readme_community_labels_optional"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L351",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_graph_json",
+      "target": "mcp_graphify_readme_codeblock_17"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L389",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_community_labels_optional",
+      "target": "mcp_graphify_readme_codeblock_18"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L401",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_architecture",
+      "target": "mcp_graphify_readme_codeblock_19"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L442",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_project_structure",
+      "target": "mcp_graphify_readme_codeblock_20"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L468",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_development",
+      "target": "mcp_graphify_readme_codeblock_21"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L484",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_development",
+      "target": "mcp_graphify_readme_test_with_mcp_inspector"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L486",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcp_graphify_readme_test_with_mcp_inspector",
+      "target": "mcp_graphify_readme_codeblock_22"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/auth/login.ts",
+      "source": "auth_login",
+      "target": "auth_session"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/auth/login.ts",
+      "source": "auth_login",
+      "target": "api_middleware"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/auth/logout.ts",
+      "source": "auth_session",
+      "target": "auth_logout"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/auth/session.ts",
+      "source": "auth_session",
+      "target": "db_query"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/api/routes.ts",
+      "source": "db_query",
+      "target": "api_routes"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/db/migrate.ts",
+      "source": "db_query",
+      "target": "db_migrate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/api/routes.ts",
+      "source": "api_middleware",
+      "target": "api_routes"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source": "arch_overview",
+      "target": "auth_design"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "graph-loader.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "graph_store_js",
+      "target": "graph_loader_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "graph_loader_js",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_query_graph_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_get_node_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_get_neighbors_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_get_community_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_god_nodes_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_graph_stats_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "tools_shortest_path_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "server_js",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "index.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "install_js",
+      "target": "index_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/graph-loader.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "graph_loader_loadgraph"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/query-graph.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "query_graph_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/get-node.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "get_node_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/get-neighbors.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "get_neighbors_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/get-community.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "get_community_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/god-nodes.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "god_nodes_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/graph-stats.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "graph_stats_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/tools/shortest-path.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_store_graphstore",
+      "target": "shortest_path_tool"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_loader_loadgraph",
+      "target": "index_main"
+    },
+    {
+      "relation": "produces_data_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "graph_loader_loadgraph",
+      "target": "readme_graphify"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "index_main"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "server_wrap"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "query_graph_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "get_node_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "get_neighbors_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "get_community_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "god_nodes_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "graph_stats_tool"
+    },
+    {
+      "relation": "registers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "shortest_path_tool"
+    },
+    {
+      "relation": "implemented_by",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_createserver",
+      "target": "readme_mcp_protocol"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_install",
+      "target": "index_main"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_install",
+      "target": "install_installskill"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_install",
+      "target": "install_getconfigpath"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_install",
+      "target": "install_getmcpkey"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_uninstall",
+      "target": "index_main"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_uninstall",
+      "target": "install_getconfigpath"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_uninstall",
+      "target": "install_getmcpkey"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_findvscodeconfig",
+      "target": "install_getconfigpath"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/install.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "install_findopencodeconfig",
+      "target": "install_getconfigpath"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_main",
+      "target": "index_parseargs"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_main",
+      "target": "index_printhelp"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/tools/query-graph.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "query_graph_tool",
+      "target": "graph_stats_tool"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/tools/get-node.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "get_node_tool",
+      "target": "get_neighbors_tool"
+    },
+    {
+      "relation": "depends_on",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_mcp_graphify",
+      "target": "readme_graphify"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_mcp_graphify",
+      "target": "readme_design_esm"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "mcp_tool_set",
+      "label": "MCP Tool Set",
+      "nodes": [
+        "query_graph_tool",
+        "get_node_tool",
+        "get_neighbors_tool",
+        "get_community_tool",
+        "god_nodes_tool",
+        "graph_stats_tool",
+        "shortest_path_tool"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "server_startup_pipeline",
+      "label": "Server Startup Pipeline",
+      "nodes": [
+        "index_main",
+        "graph_loader_loadgraph",
+        "graph_store_graphstore",
+        "server_createserver"
+      ],
+      "relation": "sequenced",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "mcp_installer_suite",
+      "label": "MCP Installer Suite",
+      "nodes": [
+        "install_install",
+        "install_uninstall",
+        "install_installskill",
+        "install_getconfigpath",
+        "install_getmcpkey"
+      ],
+      "relation": "cooperate",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0
+    }
+  ],
+  "built_at_commit": "ab28ab2cc3eddc93f4ad5ddeac357d617e9060e9"
+}

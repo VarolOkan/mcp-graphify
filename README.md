@@ -14,13 +14,13 @@ npm install -g mcp-graphify
 
 # Run on an existing graphify project
 cd my-project
-mcp-graphify --graph-dir ./graphify-out
+mcp-graphify --graph-dir ./.graphify
 ```
 
 Or run without installing:
 
 ```bash
-npx mcp-graphify --graph-dir ./graphify-out
+npx mcp-graphify --graph-dir ./.graphify
 ```
 
 ---
@@ -39,7 +39,7 @@ Add to your `claude_desktop_config.json`:
       "args": [
         "/path/to/mcp-graphify/src/index.js",
         "--graph-dir",
-        "/absolute/path/to/graphify-out"
+        "/absolute/path/to/.graphify"
       ]
     }
   }
@@ -58,7 +58,7 @@ Add to your `opencode.json` (project-local or global `~/.config/opencode/opencod
       "args": [
         "/path/to/mcp-graphify/src/index.js",
         "--graph-dir",
-        "/absolute/path/to/graphify-out"
+        "/absolute/path/to/.graphify"
       ]
     }
   }
@@ -77,7 +77,7 @@ Add to your `.vscode/mcp.json` or global VS Code MCP config:
       "args": [
         "/path/to/mcp-graphify/src/index.js",
         "--graph-dir",
-        "/absolute/path/to/graphify-out"
+        "/absolute/path/to/.graphify"
       ]
     }
   }
@@ -88,13 +88,13 @@ Add to your `.vscode/mcp.json` or global VS Code MCP config:
 
 ```bash
 # Detect and install for all supported MCP hosts
-mcp-graphify install --graph-dir /absolute/path/to/graphify-out
+mcp-graphify install --graph-dir /absolute/path/to/.graphify
 
 # Or target a specific host
-mcp-graphify install --host claude --graph-dir /absolute/path/to/graphify-out
-mcp-graphify install --host opencode --graph-dir /absolute/path/to/graphify-out
-mcp-graphify install --host vscode --graph-dir /absolute/path/to/graphify-out
-mcp-graphify install --host windsurf --graph-dir /absolute/path/to/graphify-out
+mcp-graphify install --host claude --graph-dir /absolute/path/to/.graphify
+mcp-graphify install --host opencode --graph-dir /absolute/path/to/.graphify
+mcp-graphify install --host vscode --graph-dir /absolute/path/to/.graphify
+mcp-graphify install --host windsurf --graph-dir /absolute/path/to/.graphify
 ```
 
 The installer detects each host's config location, reads the existing config, and inserts or updates the `mcp-graphify` entry. It prints a confirmation of what was changed.
@@ -141,7 +141,7 @@ Commands:
 
 Options (serve):
   --transport    Transport to use (stdio | http)          [default: "stdio"]
-  --graph-dir    Path to the graphify-out directory       [default: "./graphify-out"]
+  --graph-dir    Path to the .graphify directory       [default: "./.graphify"]
   --port         HTTP server port                         [default: 3100]
   --labels       Path to community labels JSON            [default: "<graph-dir>/.graphify_labels.json"]
   --help         Show this help
@@ -149,7 +149,7 @@ Options (serve):
 Options (install):
   --host         Target MCP host (claude | opencode | vscode | windsurf | all)
                                                                         [default: "all"]
-  --graph-dir    Absolute path to graphify-out directory                [required]
+  --graph-dir    Absolute path to .graphify directory                [required]
   --skill        Also generate opencode SKILL.md
   --help         Show this help
 
@@ -344,7 +344,7 @@ Find the shortest path between two nodes using BFS.
 
 ## Data Format
 
-The server expects a `graph.json` file in the graph directory (typically `graphify-out/graph.json`), produced by graphify.
+The server expects a `graph.json` file in the graph directory (typically `.graphify/graph.json`), produced by graphify.
 
 ### graph.json
 
@@ -447,7 +447,7 @@ mcp-graphify/
 │   ├── index.js              # CLI entry — dispatch to install or serve
 │   ├── install.js            # Install/uninstall for MCP host configs + SKILL.md
 │   ├── server.js             # Create McpServer, register tools
-│   ├── graph-loader.js       # Read & parse graphify-out/graph.json
+│   ├── graph-loader.js       # Read & parse .graphify/graph.json
 │   ├── graph-store.js        # In-memory graph indexes
 │   └── tools/
 │       ├── query-graph.js
@@ -457,7 +457,7 @@ mcp-graphify/
 │       ├── god-nodes.js
 │       ├── graph-stats.js
 │       └── shortest-path.js
-└── graphify-out/
+└── .graphify/
     └── graph.json             # Example/symlink to actual graphify output
 ```
 
@@ -472,13 +472,13 @@ cd mcp-graphify
 npm install
 
 # Run locally
-node src/index.js --graph-dir ./graphify-out
+node src/index.js --graph-dir ./.graphify
 
 # HTTP mode
-node src/index.js --transport http --port 3100 --graph-dir ./graphify-out
+node src/index.js --transport http --port 3100 --graph-dir ./.graphify
 
 # Install to a specific host during development
-node src/index.js install --host claude --graph-dir $(pwd)/graphify-out
+node src/index.js install --host claude --graph-dir $(pwd)/.graphify
 ```
 
 ### Test with MCP Inspector

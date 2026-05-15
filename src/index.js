@@ -21,14 +21,14 @@ Usage:
 
 Options (serve):
   --transport    Transport to use (stdio | http)          default: stdio
-  --graph-dir    Path to graphify-out directory           default: ./graphify-out
+  --graph-dir    Path to .graphify directory           default: ./.graphify
   --port         HTTP server port                         default: 3100
   --help         Show this help
 
 Options (install):
   --host         Target host (claude | opencode | vscode | windsurf | all)
                                                           default: all
-  --graph-dir    Absolute path to graphify-out directory  required
+  --graph-dir    Absolute path to .graphify directory  required
   --skill        Also generate opencode SKILL.md
 
 Options (uninstall):
@@ -70,7 +70,7 @@ async function main() {
     const host = args.host || "all";
     const graphDir = args["graph-dir"]
       ? resolve(args["graph-dir"])
-      : resolve("./graphify-out");
+      : resolve("./.graphify");
     install(host, graphDir, { skill: !!args.skill });
     return;
   }
@@ -85,7 +85,7 @@ async function main() {
     const graphDir = resolve(
       args["graph-dir"] ||
         process.env.MCP_GRAPHIFY_GRAPH_DIR ||
-        "./graphify-out",
+        "./.graphify",
     );
     const transportType = args.transport || "stdio";
     const port = parseInt(

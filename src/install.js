@@ -44,15 +44,12 @@ function getConfigPath(host) {
 
 function getMcpKey(host) {
   if (host === "vscode" || host === "windsurf") return "servers";
+  if (host === "opencode") return "mcp";
   return "mcpServers";
 }
 
 export function install(host, graphDir, { skill } = {}) {
   const serverPath = new URL("index.js", import.meta.url).pathname;
-  const entry = {
-    command: "node",
-    args: [serverPath, "--graph-dir", graphDir],
-  };
 
   const hosts =
     host === "all"
@@ -76,9 +73,14 @@ export function install(host, graphDir, { skill } = {}) {
       config = {};
     }
 
+    const entry =
+      h === "opencode"
+        ? { type: "local", command: ["node", serverPath, "--graph-dir", graphDir] }
+        : { command: "node", args: [serverPath, "--graph-dir", graphDir] };
+
     const key = getMcpKey(h);
     if (!config[key]) config[key] = {};
-    config[key]["mcp-graphify"] = entry;
+    config[key]["graphify"] = entry;
 
     const dir = configPath.split("/").slice(0, -1).join("/");
     if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
@@ -108,8 +110,8 @@ export function uninstall(host) {
     try {
       const config = JSON.parse(readFileSync(configPath, "utf-8"));
       const key = getMcpKey(h);
-      if (config[key]?.["mcp-graphify"]) {
-        delete config[key]["mcp-graphify"];
+      if (config[key]?.["graphify"]) {
+        delete config[key]["graphify"];
         writeFileSync(configPath, JSON.stringify(config, null, 2) + "\n");
         console.log(`[${h}] Removed from ${configPath}`);
       } else {

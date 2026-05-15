@@ -1,0 +1,54 @@
+{
+  "/home/varol/projects/mcp-graphify/src/graph-store.js": {
+    "mtime": 1778800609.4605982,
+    "hash": "a5b14eec5ef1e149c41999aaf42974a3"
+  },
+  "/home/varol/projects/mcp-graphify/src/graph-loader.js": {
+    "mtime": 1778798632.3878176,
+    "hash": "08207a5f4e5e802b6a904c9621a97fc9"
+  },
+  "/home/varol/projects/mcp-graphify/src/server.js": {
+    "mtime": 1778839501.0624125,
+    "hash": "0cdf3a36f5ae5fba1849cc38e95eb1e0"
+  },
+  "/home/varol/projects/mcp-graphify/src/install.js": {
+    "mtime": 1778839503.3061185,
+    "hash": "d011cb80ce556fb962adf24d22adc34a"
+  },
+  "/home/varol/projects/mcp-graphify/src/index.js": {
+    "mtime": 1778839505.1218805,
+    "hash": "ee06d3df72dc6b524c7adcf94cdfdbfe"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/query-graph.js": {
+    "mtime": 1778798645.2541962,
+    "hash": "fe09daa779e8a9a72093973c6c732caa"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/get-node.js": {
+    "mtime": 1778798646.0700934,
+    "hash": "3d230c6809d337a2b12cfab2f55520da"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/get-neighbors.js": {
+    "mtime": 1778798647.081966,
+    "hash": "d4107a016ba3a5ba24d8738d2d13956d"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/get-community.js": {
+    "mtime": 1778798647.8418703,
+    "hash": "2ed14b25c411780a17cf8036453a3080"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/god-nodes.js": {
+    "mtime": 1778798648.3858018,
+    "hash": "f477b4e59b79f6c6cb32a8d0d9e46033"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/graph-stats.js": {
+    "mtime": 1778798648.8537428,
+    "hash": "a3b02d719c9e514b800228df5cdb4e45"
+  },
+  "/home/varol/projects/mcp-graphify/src/tools/shortest-path.js": {
+    "mtime": 1778798650.0415933,
+    "hash": "768847f418133242191e6c55a59d6de1"
+  },
+  "/home/varol/projects/mcp-graphify/README.md": {
+    "mtime": 1778801618.8480606,
+    "hash": "220893c54cff0bcf2c9d60c3755bdbcd"
+  }
+}
